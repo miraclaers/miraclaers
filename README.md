@@ -64,16 +64,3 @@ collaborating with professional development teams and international clients.
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
 <br/>
-
-## Experience
-
-- 🏆  **Freelancer** (11/2024 – Present)
-      Full Stack Developer, AI Developer & Database Designer                         Remote
-- 🎖️  **Knowledge21 Co., Ltd.**   (06/2019 – 11/2024)
-      Full Stack Developer & AI Developer              Kanazawa, Ishikawa Prefecture, Japan
-- ⚡ **ITSector**     (09/2016 – 04/2019)
-      Backend Developer & Database Designer                               Bragança, Portugal
-- 🚀 **University Development Projects**    (12/2014 – 09/2016)
-      Web Developer                                                       Bragança, Portugal
-
-<br/>
